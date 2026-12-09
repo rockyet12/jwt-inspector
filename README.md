@@ -76,11 +76,15 @@ cd jwt-inspector
 dotnet build -c Release
 ```
 
-Para usarlo sin instalar:
+El build deja el ejecutable listo. Para usarlo sin instalar nada:
 
 ```bash
-dotnet run --project src/JwtInspector.Cli -- "$TOKEN"
+./src/JwtInspector.Cli/bin/Release/net10.0/jwt-inspector "$TOKEN"
 ```
+
+Ese ejecutable arranca en ~0.1 s porque no recompila nada. `dotnet run` también
+funciona, pero **recompila el proyecto en cada ejecución** (varios segundos), así
+que conviene reservarlo para desarrollo.
 
 ### Instalarlo como comando global
 
