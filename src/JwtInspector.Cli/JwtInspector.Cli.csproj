@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>JwtInspector.Cli</RootNamespace>
+    <AssemblyName>jwt-inspector</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\JwtInspector.Domain\JwtInspector.Domain.csproj" />
+    <ProjectReference Include="..\JwtInspector.Analysis\JwtInspector.Analysis.csproj" />
+    <ProjectReference Include="..\JwtInspector.Security\JwtInspector.Security.csproj" />
+  </ItemGroup>
+
+</Project>

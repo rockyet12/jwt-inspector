@@ -1,0 +1,23 @@
+# .NET
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+
+# Secretos
+.env
+.env.*
+!.env.example
+
+# Tests
+coverage/
+TestResults/
+*.trx
+
+# Logs
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
