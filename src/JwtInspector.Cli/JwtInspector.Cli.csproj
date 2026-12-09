@@ -4,6 +4,14 @@
     <OutputType>Exe</OutputType>
     <RootNamespace>JwtInspector.Cli</RootNamespace>
     <AssemblyName>jwt-inspector</AssemblyName>
+
+    <!-- Empaquetado como herramienta global: dotnet tool install -g jwt-inspector -->
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>jwt-inspector</ToolCommandName>
+    <PackageId>jwt-inspector</PackageId>
+    <Version>1.0.0</Version>
+    <Description>Inspecciona tokens JWT: decodifica header y payload, analiza claims y verifica firmas HMAC.</Description>
+    <PackageTags>jwt;security;cli;inspector</PackageTags>
   </PropertyGroup>
 
   <ItemGroup>

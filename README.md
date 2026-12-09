@@ -82,6 +82,19 @@ Para usarlo sin instalar:
 dotnet run --project src/JwtInspector.Cli -- "$TOKEN"
 ```
 
+### Instalarlo como comando global
+
+El proyecto se empaqueta como `dotnet tool`, así que podés generar el paquete e instalarlo:
+
+```bash
+dotnet pack src/JwtInspector.Cli -c Release -o ./nupkg
+dotnet tool install --global jwt-inspector --add-source ./nupkg
+
+jwt-inspector --version   # jwt-inspector 1.0.0
+```
+
+Para desinstalarlo: `dotnet tool uninstall --global jwt-inspector`.
+
 ---
 
 ## Uso
@@ -150,7 +163,7 @@ La dirección de dependencias es hacia adentro: `Cli → Analysis/Security → D
 dotnet test
 ```
 
-**68 tests** en total: análisis de claims, verificación de firma (incluye manipulación de payload, `alg: none` y confusión de algoritmos) y comportamiento del CLI (opciones, JSON, stdin y exit codes).
+**84 tests** en total: parser (estructura, Base64Url y JSON), análisis de claims, verificación de firma (incluye manipulación de payload, `alg: none` y confusión de algoritmos) y comportamiento del CLI (opciones, JSON, stdin y exit codes).
 
 ---
 
