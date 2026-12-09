@@ -8,6 +8,7 @@
   <Folder Name="/tests/">
     <Project Path="tests/JwtInspector.Analysis.Tests/JwtInspector.Analysis.Tests.csproj" />
     <Project Path="tests/JwtInspector.Cli.Tests/JwtInspector.Cli.Tests.csproj" />
+    <Project Path="tests/JwtInspector.Domain.Tests/JwtInspector.Domain.Tests.csproj" />
     <Project Path="tests/JwtInspector.Security.Tests/JwtInspector.Security.Tests.csproj" />
   </Folder>
 </Solution>
